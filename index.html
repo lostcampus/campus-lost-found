@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+ <title>مفقودات الجامعة</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <nav class="navbar">
+
+            <div class="logo">
+                مفقودات الجامعة
+            </div>
+
+            <div class="nav-links">
+                <a href="#home">الرئيسية</a>
+                <a href="#search">استعراض المفقودات</a>
+                <a href="#about">عن الموقع</a>
+            </div>
+
+        </nav>
+    </header>
+
+
+
+    <section class="hero" id="home">
+
+        <div class="hero-content">
+
+            <span class="subtitle">
+                University Lost & Found
+            </span>
+
+            <h1>
+                هل تبحث عن غرضك المفقود؟
+            </h1>
+
+            <p class="hero-description">
+                منصة مخصصة لمساعدة طلبة الجامعة في العثور
+                على أغراضهم المفقودة بسهولة من خلال استعراض
+                الأغراض المسجلة وتصنيفها.
+            </p>
+
+            <a href="#search" class="primary-button">
+                استعرض المفقودات
+            </a>
+
+        </div>
+
+    </section>
+
+
+
+    <section class="search-section" id="search">
+
+        <div class="search-box">
+
+            <h2>
+                استعرض المفقودات
+            </h2>
+
+            <p>
+                يمكنك تحديد الفئة واللون للوصول إلى الأغراض المطلوبة.
+            </p>
+
+            <div class="filters">
+
+                <!-- Category Filter -->
+                <div class="filter-group">
+
+                    <label for="categoryFilter">
+                        تصنيف الغرض
+                    </label>
+
+                    <select id="categoryFilter">
+
+                        <option value="all">
+                            كل الفئات
+                        </option>
+
+                        <option value="bags">
+                            حقائب
+                        </option>
+
+                        <option value="electronics">
+                            إلكترونيات
+                        </option>
+
+                        <option value="accessories">
+                            إكسسوارات
+                        </option>
+
+                        <option value="other">
+                            أخرى
+                        </option>
+
+                    </select>
+
+                </div>
+
+
+             
+                <div class="filter-group">
+
+                    <label for="colorFilter">
+                        لون الغرض
+                    </label>
+
+                    <select id="colorFilter">
+
+                        <option value="all">
+                            كل الألوان
+                        </option>
+
+                        <option value="black">
+                            أسود
+                        </option>
+
+                        <option value="blue">
+                            أزرق
+                        </option>
+
+                        <option value="brown">
+                            بني
+                        </option>
+
+                        <option value="white">
+                            أبيض
+                        </option>
+
+                    </select>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+  
+    <section class="results-section">
+
+        <h2>
+            الأغراض المسجلة
+        </h2>
+
+        <p>
+            استعرض الأغراض المفقودة المسجلة في الجامعة.
+        </p>
+
+      
+        <div class="items-container" id="itemsContainer">
+
+        </div>
+
+   
+        <p id="noResults" class="hidden">
+            لا توجد أغراض تطابق اختياراتك.
+        </p>
+
+    </section>
+
+
+  
+    <section class="about-section" id="about">
+
+        <h2>
+            عن الموقع
+        </h2>
+
+        <p>
+            مفقودات الجامعة هو نموذج تجريبي يهدف إلى تسهيل
+            استعراض الأغراض المفقودة داخل الحرم الجامعي،
+            من خلال تنظيمها حسب الفئة واللون لتسهيل الوصول إليها.
+        </p>
+
+    </section>
+
+
+    
+    <footer>
+
+        <p>
+       نموذج اولي لمشروع مفقودات الجامعة
+        </p>
+
+        <p>
+            University Lost & Found
+        </p>
+
+    </footer>
+
+
+ 
+    <script src="script.js"></script>
+
+</body>
+
+</html>
